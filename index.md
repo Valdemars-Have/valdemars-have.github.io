@@ -17,7 +17,7 @@ Ejerforeningen omfatter boliger i nummer 5,7,9 og 26,28,30.
 * [Storskrald](/storskrald)
 
 * [Blødgøring af vand](/blodgoring)
-* [WIFI I p-kælder](/wifi)
+* [WIFI i p-kælder](/wifi)
 
 * [Gæsteparkering](/parkering)
 * [Lader til el-bil](/elbil)
